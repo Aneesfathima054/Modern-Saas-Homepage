@@ -1,0 +1,64 @@
+body {
+    padding-top: 70px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* Feature Cards */
+.feature-card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Testimonial Cards */
+.testimonial-card {
+    border-radius: 15px;
+    border: none;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: scale(1.05);
+}
+
+/* Gradient Button */
+.btn-gradient {
+    background: linear-gradient(45deg, #ff6b6b, #f06595);
+    border: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-gradient:hover {
+    transform: scale(1.1);
+}
+
+/* CTA Section */
+.cta-section {
+    background: linear-gradient(135deg, #6f42c1, #d63384);
+}
+
+.btn-cta {
+    background: white;
+    color: #6f42c1;
+    border-radius: 30px;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+/* Animated CTA */
+.btn-cta:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(255,255,255,0.8);
+}
